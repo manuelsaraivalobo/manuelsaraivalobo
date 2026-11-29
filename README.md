@@ -8,7 +8,7 @@ Portuguese, based between Barcelona and Lisbon. I build things, then invest in p
 - 🧠 **AI tools at Nauta Capital**: internal startup analyst, inbound screening, TOF creator
 - 🍼 **Baby VC**: community lead, 20 sessions hosted in VC offices
 
-**Now**: looking to join a high-growth startup with international ambition. Next stop SF.
+**Now**: Next stop SF.
 
 🏄 Surf when there's swell. Build when there isn't.
 
